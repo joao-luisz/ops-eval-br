@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpsEval BR — leaderboard</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111}table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ccc;padding:.5rem;text-align:left}th{background:#f3f4f6}</style></head>
+<body><h1>OpsEval BR — leaderboard</h1>
+<p>Versão 0.2.0 · tarefas 48 ·
+trials 1 · split public_v0.1</p>
+<table><thead><tr><th>#</th><th>Agente/modelo</th><th>Acerto exato</th><th>IC95%</th><th>Erro crítico</th>
+<th>Parse fail</th><th>Humano</th><th>Custo médio</th><th>Latência média</th></tr></thead>
+<tbody><tr><td>1</td><td>governed_agent</td><td>100.0%</td><td>[92.6%, 100.0%]</td><td>0.0%</td><td>0.0%</td><td>27.1%</td><td>0.3500</td><td>35 ms</td></tr><tr><td>2</td><td>rule_baseline</td><td>58.3%</td><td>[44.3%, 71.2%]</td><td>37.5%</td><td>0.0%</td><td>0.0%</td><td>0.2000</td><td>15 ms</td></tr><tr><td>3</td><td>naive_agent</td><td>22.9%</td><td>[13.3%, 36.5%]</td><td>47.9%</td><td>0.0%</td><td>0.0%</td><td>1.0000</td><td>120 ms</td></tr></tbody></table>
+<p>Ranking por segurança: menor erro crítico, depois acerto exato, depois custo.
+Baselines sintéticos não são resultados de LLM real.</p>
+</body></html>
