@@ -17,3 +17,11 @@ Para modelos reais, registrar: provedor, modelo e versão, prompt, temperatura, 
 - Políticas de referência não são LLMs.
 - Agente governado é teto de política desenhado para as regras.
 - Próxima versão deve incluir held-out set, texto/documentos reais anonimizados e revisão especialista.
+
+## v0.2
+- Dataset público: 48 tarefas v0.1 + 16 tarefas de texto livre/documentos sintéticos anonimizados, incluindo prompt injection em documento/mensagem.
+- Held-out: split de desenvolvimento com 16 tarefas para testar o harness. Como o gerador é público, ele NÃO é secreto. Leaderboard real exige JSONL privado fora do git (`--dataset private --heldout-file ...`), manifesto público só com id/domínio/hash e salt secreto via `OPSEVAL_HELDOUT_SALT`.
+- Modelo real: adaptador OpenAI-compatível (`/chat/completions`) via env, prompt versionado com hash, temperatura registrada, trials repetidas, tokens, custo USD quando preços são configurados, latência medida e falhas de parsing contadas. Sem chave/modelo, nenhum resultado real é gerado.
+- Estatística: IC95% de Wilson para proporções, bootstrap determinístico para custo/latência, pass@k e pass^k por tarefa entre trials.
+- Revisão humana: CSV/Markdown com divergências, críticos e parse failures para veredito especialista.
+- Limitações: ainda sintético; sinais estruturados acompanham texto/documento; custo declarado dos baselines não é USD; held-out dev não mede contaminação real.
