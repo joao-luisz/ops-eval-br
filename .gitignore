@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .venv/
+.env
+heldout-private*.jsonl
+private-heldout*.jsonl

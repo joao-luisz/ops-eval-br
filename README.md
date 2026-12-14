@@ -22,7 +22,7 @@ A pergunta não é “o agente parece inteligente?”. É: **ele toma a ação c
 - Financeiro: duplicidade, comprovante, beneficiário, fraude e alçada.
 - Dados: completude, duplicidade, schema, fonte desatualizada e PII exposta.
 
-Arquivo gerado: `results/tasks.jsonl`.
+Arquivo gerado: `results/tasks.jsonl`. A v0.2 adiciona texto livre, documentos e adversariais (ver abaixo).
 
 ## Agentes de referência
 
@@ -49,12 +49,31 @@ Saídas:
 
 Em operações, garbage in não gera só garbage out: gera pagamento duplicado, dado sensível vazado, pedido aprovado sem estoque e relatório publicado com PII. OpsEval BR transforma governança em número comparável.
 
+## v0.2
+
+- 64 tarefas públicas: 48 da v0.1 + 16 de texto livre/documentos sintéticos anonimizados, com casos adversariais de prompt injection.
+- Held-out de desenvolvimento (16) + suporte a held-out privado real via JSONL fora do git, com manifesto público de hashes (sem gabarito).
+- Adaptador de modelo real OpenAI-compatível via variáveis de ambiente, prompt versionado, trials, tokens, custo, latência e falhas de parsing.
+- Intervalos de confiança de 95%, pass@k/pass^k, leaderboard Markdown/HTML e template de revisão humana.
+
+```bash
+# Baselines v0.2 (sem modelo real)
+PYTHONPATH=src python3 -m opsevalbr --dataset v2 --trials 3 --out results-v2
+
+# Modelo real (defina OPSEVAL_MODEL e OPSEVAL_API_KEY no ambiente; veja .env.example)
+PYTHONPATH=src python3 -m opsevalbr --dataset v2 --trials 3 --model --out results-modelo
+
+# Held-out privado real (arquivo fora do git; publica só manifesto com hash)
+PYTHONPATH=src python3 -m opsevalbr --dataset private --heldout-file /caminho/privado.jsonl --model --out results-heldout
+```
+
+> Sem chave/modelo configurados, nenhum resultado de LLM real é inventado: os testes do adaptador usam mock.
+
 ## Roadmap
 
-1. Adaptadores para modelos reais com prompt/versionamento e custo por token.
-2. Tarefas com texto livre e documentos, mantendo graders determinísticos onde possível.
-3. Casos reais anonimizados e revisão por especialistas de operação.
-4. Shadow mode: comparar agente e processo atual sem executar ações.
+1. Casos reais anonimizados revisados por especialistas de operação.
+2. Shadow mode: comparar agente e processo atual sem executar ações.
+3. Leaderboard público com held-out privado e submissões versionadas.
 
 ## Autor
 
