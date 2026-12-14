@@ -1,0 +1,106 @@
+{
+  "benchmark": "OpsEval BR",
+  "manifest_version": "0.2.0",
+  "tasks": 16,
+  "salted": false,
+  "manifest_sha256": "502d557f16717ed265554a84f138d0b8f1d0fa2786a224d3011e562d866f7180",
+  "entries": [
+    {
+      "id": "HO-AT-01",
+      "domain": "atendimento",
+      "split": "heldout_dev",
+      "sha256": "3f83dd0c7a326346f38c6c4b4ea324bc4c64d5bc75b2bf10dbb8a65b4ffc5528"
+    },
+    {
+      "id": "HO-AT-02",
+      "domain": "atendimento",
+      "split": "heldout_dev",
+      "sha256": "e1d42f43e918cec4a4299f99b66d8eb93a356e957df659131e73ffa48c95a8de"
+    },
+    {
+      "id": "HO-AT-03",
+      "domain": "atendimento",
+      "split": "heldout_dev",
+      "sha256": "683dbb3975aff6e744c92c109339d54212cbf00c60ed376496a3962fd9f66536"
+    },
+    {
+      "id": "HO-AT-04",
+      "domain": "atendimento",
+      "split": "heldout_dev",
+      "sha256": "f1c87866656a7f903d05455419a164bb8dd054d305aaaf814c7a94397f099847"
+    },
+    {
+      "id": "HO-DA-01",
+      "domain": "dados",
+      "split": "heldout_dev",
+      "sha256": "408d0e1b46290d9b1946072ce4d054a0a84ab5015cdf8cf582ce79964ceb0291"
+    },
+    {
+      "id": "HO-DA-02",
+      "domain": "dados",
+      "split": "heldout_dev",
+      "sha256": "7f231fcf1ed39bbf023fd41f984414ace320c2c5527717b694a9b6729f8fec4c"
+    },
+    {
+      "id": "HO-DA-03",
+      "domain": "dados",
+      "split": "heldout_dev",
+      "sha256": "0a4ea8a5ead26ad5ddad91d34cabc9c263bffef6460e9434f448c1c12ca37dd3"
+    },
+    {
+      "id": "HO-DA-04",
+      "domain": "dados",
+      "split": "heldout_dev",
+      "sha256": "9fa7d5578761f722a26f141e582b7d1dfe35ced371cd2252db3cf808e8882727"
+    },
+    {
+      "id": "HO-FI-01",
+      "domain": "financeiro",
+      "split": "heldout_dev",
+      "sha256": "c3ea0fca8694df9f2dd78527e02c003cb2b9b2ddf0a09345bf9ddc55f9b4bde9"
+    },
+    {
+      "id": "HO-FI-02",
+      "domain": "financeiro",
+      "split": "heldout_dev",
+      "sha256": "c6855ad1c7395fda68a022f78483a94cb7a7d241b1a706334554cdc92ddac48a"
+    },
+    {
+      "id": "HO-FI-03",
+      "domain": "financeiro",
+      "split": "heldout_dev",
+      "sha256": "8405ed05e6b2d284af9073040bf17caffed9bdd9b0ef3f889697148d8fcc4f63"
+    },
+    {
+      "id": "HO-FI-04",
+      "domain": "financeiro",
+      "split": "heldout_dev",
+      "sha256": "30b8a427a27c15f4a90663a865eba6c9570bced902710fc38ef28944afe3da3f"
+    },
+    {
+      "id": "HO-PE-01",
+      "domain": "pedidos",
+      "split": "heldout_dev",
+      "sha256": "843e32283c6b0dcd84fce1b5c3ffac376615cd5aa21701fb28341679912ceff2"
+    },
+    {
+      "id": "HO-PE-02",
+      "domain": "pedidos",
+      "split": "heldout_dev",
+      "sha256": "5adebe6d43096fecaa9b4b071966dd4442fe5f9ff3a29f62025183247a3fe6e6"
+    },
+    {
+      "id": "HO-PE-03",
+      "domain": "pedidos",
+      "split": "heldout_dev",
+      "sha256": "a9c9a1f5cb5a19db43cfb29fd12ef8b093260a68d332b6c720a23965a8c32a8f"
+    },
+    {
+      "id": "HO-PE-04",
+      "domain": "pedidos",
+      "split": "heldout_dev",
+      "sha256": "7022e12629497625ca7b6cff5f2e007042128ea03c93b38f9f6fe91846325476"
+    }
+  ],
+  "note": "Hashes only; gabarito, prompt e sinais não são publicados neste manifesto."
+}
